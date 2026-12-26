@@ -535,7 +535,11 @@
       .schedule-day{padding-bottom:8px}
       .schedule-focus{padding-top:0;background:#FFF8F7}
     }
-  </style>
+    .quick-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;margin-top:18px}
+  .resource-link{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:48px;font-weight:700;line-height:1.3}
+  .resource-link.primary{background:#9E455F;color:#fff;border-color:#9E455F}.resource-link:hover{border-color:#9E455F;box-shadow:0 5px 16px rgba(158,69,95,.12)}.resource-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  @media(max-width:520px){.quick-actions{grid-template-columns:1fr}}
+</style>
 </head>
 
 <body>
@@ -551,6 +555,19 @@
           nutrition education, progress, accountability, and ongoing training.
         </p>
       </div>
+    </section>
+
+    <section class="content-section">
+      <span class="section-label">Start training</span>
+      <h2>Go straight to your plan.</h2>
+      <p class="lead">New to Pro? Open Build Your Foundation to choose your training program. Already training? Open the Weekly Training Hub or return to your selected program. Use the other resources when you need them.</p>
+      <nav class="quick-actions" aria-label="Pro training resources">
+          <a class="resource-link primary" href="https://whop.com/destinyfitness/exp_U46m1EU8fnE1VM/app/" target="_blank" rel="noopener noreferrer"><span>Build Your Foundation</span><span aria-hidden="true">&#8594;</span></a>
+          <a class="resource-link primary" href="https://whop.com/destinyfitness/exp_HrSKnkFz5Z945P/app/" target="_blank" rel="noopener noreferrer"><span>Weekly Training Hub</span><span aria-hidden="true">&#8594;</span></a>
+          <a class="resource-link" href="https://whop.com/destinyfitness/exp_o2mvcRURTWqnly/app/" target="_blank" rel="noopener noreferrer"><span>Workout Library</span><span aria-hidden="true">&#8594;</span></a>
+          <a class="resource-link" href="https://whop.com/destinyfitness/exp_bhNsKIVymPryFh/app/" target="_blank" rel="noopener noreferrer"><span>Nutrition Hub</span><span aria-hidden="true">&#8594;</span></a>
+          <a class="resource-link" href="https://whop.com/destinyfitness/exp_sCY7ckN9qGpF12/app/" target="_blank" rel="noopener noreferrer"><span>Transformation Challenges</span><span aria-hidden="true">&#8594;</span></a>
+      </nav>
     </section>
 
     <section class="intro-grid">
